@@ -1,0 +1,4 @@
+.DS_Store
+*.xlsx
+!data/content_reactions_clean.csv
+__pycache__/
